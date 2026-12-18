@@ -1,10 +1,10 @@
-# rena2Th
-rena2Th / AI. SI Main Model - Submodel : ama2Th, bea2Th, cas2th
+# RENA2Th
+RENA2Th / AI. SI Main Model - Submodel : AMA2Th, BEA2Th, CAS2Th
 
-* rena2Th is AI, SI Model
-* ama2Th, bea2Th, cas2th is rena2Th's Submodel
+* RENA2Th is AI, SI Model
+* AMA2Th, BEA2Th, CAS2Th is RENA2Th's Submodel
 
-rena2Th is named after renatus.
-ama2Th is named after amatus.
-bea2Th is named after beatus.
-cas2th is named after castus.
+RENA2Th is named after renatus. full name is rena2Threshold
+AMA2Th is named after amatus. full name is AMA2Threshold
+BEA2Th is named after beatus. full name is BEA2Threshold
+CAS2Th is named after castus. full name is CAS2Threshold
